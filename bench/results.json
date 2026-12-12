@@ -1,0 +1,2451 @@
+{
+  "generated_by": "bench/bench.py via loom.core.simulate",
+  "policies": [
+    "loom",
+    "thread_pool",
+    "event_loop"
+  ],
+  "runs": [
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 211,
+        "mean_latency": 71.8125,
+        "n_jobs": 96,
+        "p95_latency": 176.0,
+        "policy": "loom",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "uniform",
+        "seed": 1,
+        "throughput": 0.454976,
+        "warp_threads": 8,
+        "work_done": 808,
+        "work_submitted": 808
+      },
+      "policy": "loom",
+      "scenario": "uniform",
+      "seed": 1
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 238,
+        "mean_latency": 76.052083,
+        "n_jobs": 96,
+        "p95_latency": 205.0,
+        "policy": "loom",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "uniform",
+        "seed": 2,
+        "throughput": 0.403361,
+        "warp_threads": 8,
+        "work_done": 838,
+        "work_submitted": 838
+      },
+      "policy": "loom",
+      "scenario": "uniform",
+      "seed": 2
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 201,
+        "mean_latency": 66.166667,
+        "n_jobs": 96,
+        "p95_latency": 168.0,
+        "policy": "loom",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "uniform",
+        "seed": 3,
+        "throughput": 0.477612,
+        "warp_threads": 8,
+        "work_done": 762,
+        "work_submitted": 762
+      },
+      "policy": "loom",
+      "scenario": "uniform",
+      "seed": 3
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 192,
+        "mean_latency": 61.53125,
+        "n_jobs": 96,
+        "p95_latency": 160.0,
+        "policy": "loom",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "uniform",
+        "seed": 4,
+        "throughput": 0.5,
+        "warp_threads": 8,
+        "work_done": 749,
+        "work_submitted": 749
+      },
+      "policy": "loom",
+      "scenario": "uniform",
+      "seed": 4
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 208,
+        "mean_latency": 64.604167,
+        "n_jobs": 96,
+        "p95_latency": 169.0,
+        "policy": "loom",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "uniform",
+        "seed": 5,
+        "throughput": 0.461538,
+        "warp_threads": 8,
+        "work_done": 735,
+        "work_submitted": 735
+      },
+      "policy": "loom",
+      "scenario": "uniform",
+      "seed": 5
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 111,
+        "mean_latency": 41.9375,
+        "n_jobs": 96,
+        "p95_latency": 78.0,
+        "policy": "thread_pool",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "uniform",
+        "seed": 1,
+        "throughput": 0.864865,
+        "warp_threads": 8,
+        "work_done": 808,
+        "work_submitted": 808
+      },
+      "policy": "thread_pool",
+      "scenario": "uniform",
+      "seed": 1
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 112,
+        "mean_latency": 44.635417,
+        "n_jobs": 96,
+        "p95_latency": 82.0,
+        "policy": "thread_pool",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "uniform",
+        "seed": 2,
+        "throughput": 0.857143,
+        "warp_threads": 8,
+        "work_done": 838,
+        "work_submitted": 838
+      },
+      "policy": "thread_pool",
+      "scenario": "uniform",
+      "seed": 2
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 100,
+        "mean_latency": 41.6875,
+        "n_jobs": 96,
+        "p95_latency": 74.0,
+        "policy": "thread_pool",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "uniform",
+        "seed": 3,
+        "throughput": 0.96,
+        "warp_threads": 8,
+        "work_done": 762,
+        "work_submitted": 762
+      },
+      "policy": "thread_pool",
+      "scenario": "uniform",
+      "seed": 3
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 99,
+        "mean_latency": 39.864583,
+        "n_jobs": 96,
+        "p95_latency": 71.0,
+        "policy": "thread_pool",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "uniform",
+        "seed": 4,
+        "throughput": 0.969697,
+        "warp_threads": 8,
+        "work_done": 749,
+        "work_submitted": 749
+      },
+      "policy": "thread_pool",
+      "scenario": "uniform",
+      "seed": 4
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 99,
+        "mean_latency": 37.947917,
+        "n_jobs": 96,
+        "p95_latency": 70.0,
+        "policy": "thread_pool",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "uniform",
+        "seed": 5,
+        "throughput": 0.969697,
+        "warp_threads": 8,
+        "work_done": 735,
+        "work_submitted": 735
+      },
+      "policy": "thread_pool",
+      "scenario": "uniform",
+      "seed": 5
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 1232,
+        "mean_latency": 918.072917,
+        "n_jobs": 96,
+        "p95_latency": 1199.0,
+        "policy": "event_loop",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "uniform",
+        "seed": 1,
+        "throughput": 0.077922,
+        "warp_threads": 8,
+        "work_done": 808,
+        "work_submitted": 808
+      },
+      "policy": "event_loop",
+      "scenario": "uniform",
+      "seed": 1
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 1276,
+        "mean_latency": 972.9375,
+        "n_jobs": 96,
+        "p95_latency": 1246.0,
+        "policy": "event_loop",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "uniform",
+        "seed": 2,
+        "throughput": 0.075235,
+        "warp_threads": 8,
+        "work_done": 838,
+        "work_submitted": 838
+      },
+      "policy": "event_loop",
+      "scenario": "uniform",
+      "seed": 2
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 1160,
+        "mean_latency": 870.25,
+        "n_jobs": 96,
+        "p95_latency": 1133.0,
+        "policy": "event_loop",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "uniform",
+        "seed": 3,
+        "throughput": 0.082759,
+        "warp_threads": 8,
+        "work_done": 762,
+        "work_submitted": 762
+      },
+      "policy": "event_loop",
+      "scenario": "uniform",
+      "seed": 3
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 1143,
+        "mean_latency": 865.770833,
+        "n_jobs": 96,
+        "p95_latency": 1118.0,
+        "policy": "event_loop",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "uniform",
+        "seed": 4,
+        "throughput": 0.08399,
+        "warp_threads": 8,
+        "work_done": 749,
+        "work_submitted": 749
+      },
+      "policy": "event_loop",
+      "scenario": "uniform",
+      "seed": 4
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 1123,
+        "mean_latency": 834.010417,
+        "n_jobs": 96,
+        "p95_latency": 1094.0,
+        "policy": "event_loop",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "uniform",
+        "seed": 5,
+        "throughput": 0.085485,
+        "warp_threads": 8,
+        "work_done": 735,
+        "work_submitted": 735
+      },
+      "policy": "event_loop",
+      "scenario": "uniform",
+      "seed": 5
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 135,
+        "mean_latency": 56.208333,
+        "n_jobs": 96,
+        "p95_latency": 107.0,
+        "policy": "loom",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "patterned",
+        "seed": 1,
+        "throughput": 0.711111,
+        "warp_threads": 8,
+        "work_done": 808,
+        "work_submitted": 808
+      },
+      "policy": "loom",
+      "scenario": "patterned",
+      "seed": 1
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 137,
+        "mean_latency": 57.677083,
+        "n_jobs": 96,
+        "p95_latency": 110.0,
+        "policy": "loom",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "patterned",
+        "seed": 2,
+        "throughput": 0.70073,
+        "warp_threads": 8,
+        "work_done": 838,
+        "work_submitted": 838
+      },
+      "policy": "loom",
+      "scenario": "patterned",
+      "seed": 2
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 130,
+        "mean_latency": 53.697917,
+        "n_jobs": 96,
+        "p95_latency": 101.0,
+        "policy": "loom",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "patterned",
+        "seed": 3,
+        "throughput": 0.738462,
+        "warp_threads": 8,
+        "work_done": 762,
+        "work_submitted": 762
+      },
+      "policy": "loom",
+      "scenario": "patterned",
+      "seed": 3
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 124,
+        "mean_latency": 52.145833,
+        "n_jobs": 96,
+        "p95_latency": 93.0,
+        "policy": "loom",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "patterned",
+        "seed": 4,
+        "throughput": 0.774194,
+        "warp_threads": 8,
+        "work_done": 749,
+        "work_submitted": 749
+      },
+      "policy": "loom",
+      "scenario": "patterned",
+      "seed": 4
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 121,
+        "mean_latency": 50.197917,
+        "n_jobs": 96,
+        "p95_latency": 96.0,
+        "policy": "loom",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "patterned",
+        "seed": 5,
+        "throughput": 0.793388,
+        "warp_threads": 8,
+        "work_done": 735,
+        "work_submitted": 735
+      },
+      "policy": "loom",
+      "scenario": "patterned",
+      "seed": 5
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 111,
+        "mean_latency": 41.9375,
+        "n_jobs": 96,
+        "p95_latency": 78.0,
+        "policy": "thread_pool",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "patterned",
+        "seed": 1,
+        "throughput": 0.864865,
+        "warp_threads": 8,
+        "work_done": 808,
+        "work_submitted": 808
+      },
+      "policy": "thread_pool",
+      "scenario": "patterned",
+      "seed": 1
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 112,
+        "mean_latency": 44.635417,
+        "n_jobs": 96,
+        "p95_latency": 82.0,
+        "policy": "thread_pool",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "patterned",
+        "seed": 2,
+        "throughput": 0.857143,
+        "warp_threads": 8,
+        "work_done": 838,
+        "work_submitted": 838
+      },
+      "policy": "thread_pool",
+      "scenario": "patterned",
+      "seed": 2
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 100,
+        "mean_latency": 41.6875,
+        "n_jobs": 96,
+        "p95_latency": 74.0,
+        "policy": "thread_pool",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "patterned",
+        "seed": 3,
+        "throughput": 0.96,
+        "warp_threads": 8,
+        "work_done": 762,
+        "work_submitted": 762
+      },
+      "policy": "thread_pool",
+      "scenario": "patterned",
+      "seed": 3
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 99,
+        "mean_latency": 39.864583,
+        "n_jobs": 96,
+        "p95_latency": 71.0,
+        "policy": "thread_pool",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "patterned",
+        "seed": 4,
+        "throughput": 0.969697,
+        "warp_threads": 8,
+        "work_done": 749,
+        "work_submitted": 749
+      },
+      "policy": "thread_pool",
+      "scenario": "patterned",
+      "seed": 4
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 99,
+        "mean_latency": 37.947917,
+        "n_jobs": 96,
+        "p95_latency": 70.0,
+        "policy": "thread_pool",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "patterned",
+        "seed": 5,
+        "throughput": 0.969697,
+        "warp_threads": 8,
+        "work_done": 735,
+        "work_submitted": 735
+      },
+      "policy": "thread_pool",
+      "scenario": "patterned",
+      "seed": 5
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 1232,
+        "mean_latency": 918.072917,
+        "n_jobs": 96,
+        "p95_latency": 1199.0,
+        "policy": "event_loop",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "patterned",
+        "seed": 1,
+        "throughput": 0.077922,
+        "warp_threads": 8,
+        "work_done": 808,
+        "work_submitted": 808
+      },
+      "policy": "event_loop",
+      "scenario": "patterned",
+      "seed": 1
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 1276,
+        "mean_latency": 972.9375,
+        "n_jobs": 96,
+        "p95_latency": 1246.0,
+        "policy": "event_loop",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "patterned",
+        "seed": 2,
+        "throughput": 0.075235,
+        "warp_threads": 8,
+        "work_done": 838,
+        "work_submitted": 838
+      },
+      "policy": "event_loop",
+      "scenario": "patterned",
+      "seed": 2
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 1160,
+        "mean_latency": 870.25,
+        "n_jobs": 96,
+        "p95_latency": 1133.0,
+        "policy": "event_loop",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "patterned",
+        "seed": 3,
+        "throughput": 0.082759,
+        "warp_threads": 8,
+        "work_done": 762,
+        "work_submitted": 762
+      },
+      "policy": "event_loop",
+      "scenario": "patterned",
+      "seed": 3
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 1143,
+        "mean_latency": 865.770833,
+        "n_jobs": 96,
+        "p95_latency": 1118.0,
+        "policy": "event_loop",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "patterned",
+        "seed": 4,
+        "throughput": 0.08399,
+        "warp_threads": 8,
+        "work_done": 749,
+        "work_submitted": 749
+      },
+      "policy": "event_loop",
+      "scenario": "patterned",
+      "seed": 4
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 1123,
+        "mean_latency": 834.010417,
+        "n_jobs": 96,
+        "p95_latency": 1094.0,
+        "policy": "event_loop",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "patterned",
+        "seed": 5,
+        "throughput": 0.085485,
+        "warp_threads": 8,
+        "work_done": 735,
+        "work_submitted": 735
+      },
+      "policy": "event_loop",
+      "scenario": "patterned",
+      "seed": 5
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 360,
+        "mean_latency": 148.572917,
+        "n_jobs": 96,
+        "p95_latency": 317.0,
+        "policy": "loom",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "mismatched",
+        "seed": 1,
+        "throughput": 0.266667,
+        "warp_threads": 8,
+        "work_done": 808,
+        "work_submitted": 808
+      },
+      "policy": "loom",
+      "scenario": "mismatched",
+      "seed": 1
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 359,
+        "mean_latency": 144.71875,
+        "n_jobs": 96,
+        "p95_latency": 321.0,
+        "policy": "loom",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "mismatched",
+        "seed": 2,
+        "throughput": 0.267409,
+        "warp_threads": 8,
+        "work_done": 838,
+        "work_submitted": 838
+      },
+      "policy": "loom",
+      "scenario": "mismatched",
+      "seed": 2
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 317,
+        "mean_latency": 134.010417,
+        "n_jobs": 96,
+        "p95_latency": 283.0,
+        "policy": "loom",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "mismatched",
+        "seed": 3,
+        "throughput": 0.302839,
+        "warp_threads": 8,
+        "work_done": 762,
+        "work_submitted": 762
+      },
+      "policy": "loom",
+      "scenario": "mismatched",
+      "seed": 3
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 318,
+        "mean_latency": 130.520833,
+        "n_jobs": 96,
+        "p95_latency": 280.0,
+        "policy": "loom",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "mismatched",
+        "seed": 4,
+        "throughput": 0.301887,
+        "warp_threads": 8,
+        "work_done": 749,
+        "work_submitted": 749
+      },
+      "policy": "loom",
+      "scenario": "mismatched",
+      "seed": 4
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 298,
+        "mean_latency": 115.479167,
+        "n_jobs": 96,
+        "p95_latency": 260.0,
+        "policy": "loom",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "mismatched",
+        "seed": 5,
+        "throughput": 0.322148,
+        "warp_threads": 8,
+        "work_done": 735,
+        "work_submitted": 735
+      },
+      "policy": "loom",
+      "scenario": "mismatched",
+      "seed": 5
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 111,
+        "mean_latency": 41.9375,
+        "n_jobs": 96,
+        "p95_latency": 78.0,
+        "policy": "thread_pool",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "mismatched",
+        "seed": 1,
+        "throughput": 0.864865,
+        "warp_threads": 8,
+        "work_done": 808,
+        "work_submitted": 808
+      },
+      "policy": "thread_pool",
+      "scenario": "mismatched",
+      "seed": 1
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 112,
+        "mean_latency": 44.635417,
+        "n_jobs": 96,
+        "p95_latency": 82.0,
+        "policy": "thread_pool",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "mismatched",
+        "seed": 2,
+        "throughput": 0.857143,
+        "warp_threads": 8,
+        "work_done": 838,
+        "work_submitted": 838
+      },
+      "policy": "thread_pool",
+      "scenario": "mismatched",
+      "seed": 2
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 100,
+        "mean_latency": 41.6875,
+        "n_jobs": 96,
+        "p95_latency": 74.0,
+        "policy": "thread_pool",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "mismatched",
+        "seed": 3,
+        "throughput": 0.96,
+        "warp_threads": 8,
+        "work_done": 762,
+        "work_submitted": 762
+      },
+      "policy": "thread_pool",
+      "scenario": "mismatched",
+      "seed": 3
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 99,
+        "mean_latency": 39.864583,
+        "n_jobs": 96,
+        "p95_latency": 71.0,
+        "policy": "thread_pool",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "mismatched",
+        "seed": 4,
+        "throughput": 0.969697,
+        "warp_threads": 8,
+        "work_done": 749,
+        "work_submitted": 749
+      },
+      "policy": "thread_pool",
+      "scenario": "mismatched",
+      "seed": 4
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 99,
+        "mean_latency": 37.947917,
+        "n_jobs": 96,
+        "p95_latency": 70.0,
+        "policy": "thread_pool",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "mismatched",
+        "seed": 5,
+        "throughput": 0.969697,
+        "warp_threads": 8,
+        "work_done": 735,
+        "work_submitted": 735
+      },
+      "policy": "thread_pool",
+      "scenario": "mismatched",
+      "seed": 5
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 1232,
+        "mean_latency": 918.072917,
+        "n_jobs": 96,
+        "p95_latency": 1199.0,
+        "policy": "event_loop",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "mismatched",
+        "seed": 1,
+        "throughput": 0.077922,
+        "warp_threads": 8,
+        "work_done": 808,
+        "work_submitted": 808
+      },
+      "policy": "event_loop",
+      "scenario": "mismatched",
+      "seed": 1
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 1276,
+        "mean_latency": 972.9375,
+        "n_jobs": 96,
+        "p95_latency": 1246.0,
+        "policy": "event_loop",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "mismatched",
+        "seed": 2,
+        "throughput": 0.075235,
+        "warp_threads": 8,
+        "work_done": 838,
+        "work_submitted": 838
+      },
+      "policy": "event_loop",
+      "scenario": "mismatched",
+      "seed": 2
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 1160,
+        "mean_latency": 870.25,
+        "n_jobs": 96,
+        "p95_latency": 1133.0,
+        "policy": "event_loop",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "mismatched",
+        "seed": 3,
+        "throughput": 0.082759,
+        "warp_threads": 8,
+        "work_done": 762,
+        "work_submitted": 762
+      },
+      "policy": "event_loop",
+      "scenario": "mismatched",
+      "seed": 3
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 1143,
+        "mean_latency": 865.770833,
+        "n_jobs": 96,
+        "p95_latency": 1118.0,
+        "policy": "event_loop",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "mismatched",
+        "seed": 4,
+        "throughput": 0.08399,
+        "warp_threads": 8,
+        "work_done": 749,
+        "work_submitted": 749
+      },
+      "policy": "event_loop",
+      "scenario": "mismatched",
+      "seed": 4
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 1123,
+        "mean_latency": 834.010417,
+        "n_jobs": 96,
+        "p95_latency": 1094.0,
+        "policy": "event_loop",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "mismatched",
+        "seed": 5,
+        "throughput": 0.085485,
+        "warp_threads": 8,
+        "work_done": 735,
+        "work_submitted": 735
+      },
+      "policy": "event_loop",
+      "scenario": "mismatched",
+      "seed": 5
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 227,
+        "mean_latency": 31.125,
+        "n_jobs": 96,
+        "p95_latency": 98.0,
+        "policy": "loom",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "bursty",
+        "seed": 1,
+        "throughput": 0.422907,
+        "warp_threads": 8,
+        "work_done": 808,
+        "work_submitted": 808
+      },
+      "policy": "loom",
+      "scenario": "bursty",
+      "seed": 1
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 224,
+        "mean_latency": 27.239583,
+        "n_jobs": 96,
+        "p95_latency": 87.0,
+        "policy": "loom",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "bursty",
+        "seed": 2,
+        "throughput": 0.428571,
+        "warp_threads": 8,
+        "work_done": 838,
+        "work_submitted": 838
+      },
+      "policy": "loom",
+      "scenario": "bursty",
+      "seed": 2
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 196,
+        "mean_latency": 26.541667,
+        "n_jobs": 96,
+        "p95_latency": 85.0,
+        "policy": "loom",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "bursty",
+        "seed": 3,
+        "throughput": 0.489796,
+        "warp_threads": 8,
+        "work_done": 762,
+        "work_submitted": 762
+      },
+      "policy": "loom",
+      "scenario": "bursty",
+      "seed": 3
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 199,
+        "mean_latency": 25.0,
+        "n_jobs": 96,
+        "p95_latency": 80.0,
+        "policy": "loom",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "bursty",
+        "seed": 4,
+        "throughput": 0.482412,
+        "warp_threads": 8,
+        "work_done": 749,
+        "work_submitted": 749
+      },
+      "policy": "loom",
+      "scenario": "bursty",
+      "seed": 4
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 201,
+        "mean_latency": 23.489583,
+        "n_jobs": 96,
+        "p95_latency": 65.0,
+        "policy": "loom",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "bursty",
+        "seed": 5,
+        "throughput": 0.477612,
+        "warp_threads": 8,
+        "work_done": 735,
+        "work_submitted": 735
+      },
+      "policy": "loom",
+      "scenario": "bursty",
+      "seed": 5
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 168,
+        "mean_latency": 15.510417,
+        "n_jobs": 96,
+        "p95_latency": 26.0,
+        "policy": "thread_pool",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "bursty",
+        "seed": 1,
+        "throughput": 0.571429,
+        "warp_threads": 8,
+        "work_done": 808,
+        "work_submitted": 808
+      },
+      "policy": "thread_pool",
+      "scenario": "bursty",
+      "seed": 1
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 166,
+        "mean_latency": 16.3125,
+        "n_jobs": 96,
+        "p95_latency": 28.0,
+        "policy": "thread_pool",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "bursty",
+        "seed": 2,
+        "throughput": 0.578313,
+        "warp_threads": 8,
+        "work_done": 838,
+        "work_submitted": 838
+      },
+      "policy": "thread_pool",
+      "scenario": "bursty",
+      "seed": 2
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 160,
+        "mean_latency": 14.5625,
+        "n_jobs": 96,
+        "p95_latency": 25.0,
+        "policy": "thread_pool",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "bursty",
+        "seed": 3,
+        "throughput": 0.6,
+        "warp_threads": 8,
+        "work_done": 762,
+        "work_submitted": 762
+      },
+      "policy": "thread_pool",
+      "scenario": "bursty",
+      "seed": 3
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 161,
+        "mean_latency": 14.3125,
+        "n_jobs": 96,
+        "p95_latency": 25.0,
+        "policy": "thread_pool",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "bursty",
+        "seed": 4,
+        "throughput": 0.596273,
+        "warp_threads": 8,
+        "work_done": 749,
+        "work_submitted": 749
+      },
+      "policy": "thread_pool",
+      "scenario": "bursty",
+      "seed": 4
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 165,
+        "mean_latency": 13.90625,
+        "n_jobs": 96,
+        "p95_latency": 25.0,
+        "policy": "thread_pool",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "bursty",
+        "seed": 5,
+        "throughput": 0.581818,
+        "warp_threads": 8,
+        "work_done": 735,
+        "work_submitted": 735
+      },
+      "policy": "thread_pool",
+      "scenario": "bursty",
+      "seed": 5
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 1232,
+        "mean_latency": 831.0,
+        "n_jobs": 96,
+        "p95_latency": 1131.0,
+        "policy": "event_loop",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "bursty",
+        "seed": 1,
+        "throughput": 0.077922,
+        "warp_threads": 8,
+        "work_done": 808,
+        "work_submitted": 808
+      },
+      "policy": "event_loop",
+      "scenario": "bursty",
+      "seed": 1
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 1276,
+        "mean_latency": 887.5,
+        "n_jobs": 96,
+        "p95_latency": 1168.0,
+        "policy": "event_loop",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "bursty",
+        "seed": 2,
+        "throughput": 0.075235,
+        "warp_threads": 8,
+        "work_done": 838,
+        "work_submitted": 838
+      },
+      "policy": "event_loop",
+      "scenario": "bursty",
+      "seed": 2
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 1160,
+        "mean_latency": 798.916667,
+        "n_jobs": 96,
+        "p95_latency": 1080.0,
+        "policy": "event_loop",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "bursty",
+        "seed": 3,
+        "throughput": 0.082759,
+        "warp_threads": 8,
+        "work_done": 762,
+        "work_submitted": 762
+      },
+      "policy": "event_loop",
+      "scenario": "bursty",
+      "seed": 3
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 1143,
+        "mean_latency": 778.760417,
+        "n_jobs": 96,
+        "p95_latency": 1061.0,
+        "policy": "event_loop",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "bursty",
+        "seed": 4,
+        "throughput": 0.08399,
+        "warp_threads": 8,
+        "work_done": 749,
+        "work_submitted": 749
+      },
+      "policy": "event_loop",
+      "scenario": "bursty",
+      "seed": 4
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 0,
+        "fault_blast_radius": 0.0,
+        "fault_events": [],
+        "makespan": 1123,
+        "mean_latency": 750.677083,
+        "n_jobs": 96,
+        "p95_latency": 1014.0,
+        "policy": "event_loop",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "bursty",
+        "seed": 5,
+        "throughput": 0.085485,
+        "warp_threads": 8,
+        "work_done": 735,
+        "work_submitted": 735
+      },
+      "policy": "event_loop",
+      "scenario": "bursty",
+      "seed": 5
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 89,
+        "delayed_jobs": 71,
+        "fault_blast_radius": 0.739583,
+        "fault_events": [
+          [
+            15,
+            0,
+            12
+          ],
+          [
+            40,
+            1,
+            12
+          ],
+          [
+            65,
+            2,
+            12
+          ]
+        ],
+        "makespan": 236,
+        "mean_latency": 75.229167,
+        "n_jobs": 96,
+        "p95_latency": 201.0,
+        "policy": "loom",
+        "rework_units": 89,
+        "rows": 4,
+        "scenario": "fault",
+        "seed": 1,
+        "throughput": 0.40678,
+        "warp_threads": 8,
+        "work_done": 897,
+        "work_submitted": 808
+      },
+      "policy": "loom",
+      "scenario": "fault",
+      "seed": 1
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 85,
+        "delayed_jobs": 84,
+        "fault_blast_radius": 0.875,
+        "fault_events": [
+          [
+            15,
+            0,
+            12
+          ],
+          [
+            40,
+            1,
+            12
+          ],
+          [
+            65,
+            2,
+            12
+          ]
+        ],
+        "makespan": 253,
+        "mean_latency": 87.083333,
+        "n_jobs": 96,
+        "p95_latency": 222.0,
+        "policy": "loom",
+        "rework_units": 85,
+        "rows": 4,
+        "scenario": "fault",
+        "seed": 2,
+        "throughput": 0.379447,
+        "warp_threads": 8,
+        "work_done": 923,
+        "work_submitted": 838
+      },
+      "policy": "loom",
+      "scenario": "fault",
+      "seed": 2
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 88,
+        "delayed_jobs": 81,
+        "fault_blast_radius": 0.84375,
+        "fault_events": [
+          [
+            15,
+            0,
+            12
+          ],
+          [
+            40,
+            1,
+            12
+          ],
+          [
+            65,
+            2,
+            12
+          ]
+        ],
+        "makespan": 242,
+        "mean_latency": 84.052083,
+        "n_jobs": 96,
+        "p95_latency": 211.0,
+        "policy": "loom",
+        "rework_units": 88,
+        "rows": 4,
+        "scenario": "fault",
+        "seed": 3,
+        "throughput": 0.396694,
+        "warp_threads": 8,
+        "work_done": 850,
+        "work_submitted": 762
+      },
+      "policy": "loom",
+      "scenario": "fault",
+      "seed": 3
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 64,
+        "delayed_jobs": 71,
+        "fault_blast_radius": 0.739583,
+        "fault_events": [
+          [
+            15,
+            0,
+            12
+          ],
+          [
+            40,
+            1,
+            12
+          ],
+          [
+            65,
+            2,
+            12
+          ]
+        ],
+        "makespan": 223,
+        "mean_latency": 77.895833,
+        "n_jobs": 96,
+        "p95_latency": 191.0,
+        "policy": "loom",
+        "rework_units": 64,
+        "rows": 4,
+        "scenario": "fault",
+        "seed": 4,
+        "throughput": 0.430493,
+        "warp_threads": 8,
+        "work_done": 813,
+        "work_submitted": 749
+      },
+      "policy": "loom",
+      "scenario": "fault",
+      "seed": 4
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 74,
+        "delayed_jobs": 83,
+        "fault_blast_radius": 0.864583,
+        "fault_events": [
+          [
+            15,
+            0,
+            12
+          ],
+          [
+            40,
+            1,
+            12
+          ],
+          [
+            65,
+            2,
+            12
+          ]
+        ],
+        "makespan": 218,
+        "mean_latency": 74.84375,
+        "n_jobs": 96,
+        "p95_latency": 184.0,
+        "policy": "loom",
+        "rework_units": 74,
+        "rows": 4,
+        "scenario": "fault",
+        "seed": 5,
+        "throughput": 0.440367,
+        "warp_threads": 8,
+        "work_done": 809,
+        "work_submitted": 735
+      },
+      "policy": "loom",
+      "scenario": "fault",
+      "seed": 5
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 64,
+        "delayed_jobs": 69,
+        "fault_blast_radius": 0.71875,
+        "fault_events": [
+          [
+            15,
+            0,
+            12
+          ],
+          [
+            40,
+            1,
+            12
+          ],
+          [
+            65,
+            2,
+            12
+          ]
+        ],
+        "makespan": 123,
+        "mean_latency": 48.53125,
+        "n_jobs": 96,
+        "p95_latency": 91.0,
+        "policy": "thread_pool",
+        "rework_units": 64,
+        "rows": 4,
+        "scenario": "fault",
+        "seed": 1,
+        "throughput": 0.780488,
+        "warp_threads": 8,
+        "work_done": 872,
+        "work_submitted": 808
+      },
+      "policy": "thread_pool",
+      "scenario": "fault",
+      "seed": 1
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 97,
+        "delayed_jobs": 81,
+        "fault_blast_radius": 0.84375,
+        "fault_events": [
+          [
+            15,
+            0,
+            12
+          ],
+          [
+            40,
+            1,
+            12
+          ],
+          [
+            65,
+            2,
+            12
+          ]
+        ],
+        "makespan": 134,
+        "mean_latency": 53.6875,
+        "n_jobs": 96,
+        "p95_latency": 97.0,
+        "policy": "thread_pool",
+        "rework_units": 97,
+        "rows": 4,
+        "scenario": "fault",
+        "seed": 2,
+        "throughput": 0.716418,
+        "warp_threads": 8,
+        "work_done": 935,
+        "work_submitted": 838
+      },
+      "policy": "thread_pool",
+      "scenario": "fault",
+      "seed": 2
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 82,
+        "delayed_jobs": 79,
+        "fault_blast_radius": 0.822917,
+        "fault_events": [
+          [
+            15,
+            0,
+            12
+          ],
+          [
+            40,
+            1,
+            12
+          ],
+          [
+            65,
+            2,
+            12
+          ]
+        ],
+        "makespan": 118,
+        "mean_latency": 48.510417,
+        "n_jobs": 96,
+        "p95_latency": 87.0,
+        "policy": "thread_pool",
+        "rework_units": 82,
+        "rows": 4,
+        "scenario": "fault",
+        "seed": 3,
+        "throughput": 0.813559,
+        "warp_threads": 8,
+        "work_done": 844,
+        "work_submitted": 762
+      },
+      "policy": "thread_pool",
+      "scenario": "fault",
+      "seed": 3
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 78,
+        "delayed_jobs": 73,
+        "fault_blast_radius": 0.760417,
+        "fault_events": [
+          [
+            15,
+            0,
+            12
+          ],
+          [
+            40,
+            1,
+            12
+          ],
+          [
+            65,
+            2,
+            12
+          ]
+        ],
+        "makespan": 117,
+        "mean_latency": 45.979167,
+        "n_jobs": 96,
+        "p95_latency": 84.0,
+        "policy": "thread_pool",
+        "rework_units": 78,
+        "rows": 4,
+        "scenario": "fault",
+        "seed": 4,
+        "throughput": 0.820513,
+        "warp_threads": 8,
+        "work_done": 827,
+        "work_submitted": 749
+      },
+      "policy": "thread_pool",
+      "scenario": "fault",
+      "seed": 4
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 88,
+        "delayed_jobs": 77,
+        "fault_blast_radius": 0.802083,
+        "fault_events": [
+          [
+            15,
+            0,
+            12
+          ],
+          [
+            40,
+            1,
+            12
+          ],
+          [
+            65,
+            2,
+            12
+          ]
+        ],
+        "makespan": 121,
+        "mean_latency": 45.59375,
+        "n_jobs": 96,
+        "p95_latency": 83.0,
+        "policy": "thread_pool",
+        "rework_units": 88,
+        "rows": 4,
+        "scenario": "fault",
+        "seed": 5,
+        "throughput": 0.793388,
+        "warp_threads": 8,
+        "work_done": 823,
+        "work_submitted": 735
+      },
+      "policy": "thread_pool",
+      "scenario": "fault",
+      "seed": 5
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 96,
+        "fault_blast_radius": 1.0,
+        "fault_events": [
+          [
+            15,
+            0,
+            12
+          ],
+          [
+            40,
+            1,
+            12
+          ],
+          [
+            65,
+            2,
+            12
+          ]
+        ],
+        "makespan": 1267,
+        "mean_latency": 953.03125,
+        "n_jobs": 96,
+        "p95_latency": 1234.0,
+        "policy": "event_loop",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "fault",
+        "seed": 1,
+        "throughput": 0.07577,
+        "warp_threads": 8,
+        "work_done": 808,
+        "work_submitted": 808
+      },
+      "policy": "event_loop",
+      "scenario": "fault",
+      "seed": 1
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 96,
+        "fault_blast_radius": 1.0,
+        "fault_events": [
+          [
+            15,
+            0,
+            12
+          ],
+          [
+            40,
+            1,
+            12
+          ],
+          [
+            65,
+            2,
+            12
+          ]
+        ],
+        "makespan": 1311,
+        "mean_latency": 1008.40625,
+        "n_jobs": 96,
+        "p95_latency": 1281.0,
+        "policy": "event_loop",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "fault",
+        "seed": 2,
+        "throughput": 0.073227,
+        "warp_threads": 8,
+        "work_done": 838,
+        "work_submitted": 838
+      },
+      "policy": "event_loop",
+      "scenario": "fault",
+      "seed": 2
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 96,
+        "fault_blast_radius": 1.0,
+        "fault_events": [
+          [
+            15,
+            0,
+            12
+          ],
+          [
+            40,
+            1,
+            12
+          ],
+          [
+            65,
+            2,
+            12
+          ]
+        ],
+        "makespan": 1195,
+        "mean_latency": 905.53125,
+        "n_jobs": 96,
+        "p95_latency": 1168.0,
+        "policy": "event_loop",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "fault",
+        "seed": 3,
+        "throughput": 0.080335,
+        "warp_threads": 8,
+        "work_done": 762,
+        "work_submitted": 762
+      },
+      "policy": "event_loop",
+      "scenario": "fault",
+      "seed": 3
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 96,
+        "fault_blast_radius": 1.0,
+        "fault_events": [
+          [
+            15,
+            0,
+            12
+          ],
+          [
+            40,
+            1,
+            12
+          ],
+          [
+            65,
+            2,
+            12
+          ]
+        ],
+        "makespan": 1178,
+        "mean_latency": 900.916667,
+        "n_jobs": 96,
+        "p95_latency": 1153.0,
+        "policy": "event_loop",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "fault",
+        "seed": 4,
+        "throughput": 0.081494,
+        "warp_threads": 8,
+        "work_done": 749,
+        "work_submitted": 749
+      },
+      "policy": "event_loop",
+      "scenario": "fault",
+      "seed": 4
+    },
+    {
+      "metrics": {
+        "completed": 96,
+        "defects": 0,
+        "delayed_jobs": 96,
+        "fault_blast_radius": 1.0,
+        "fault_events": [
+          [
+            15,
+            0,
+            12
+          ],
+          [
+            40,
+            1,
+            12
+          ],
+          [
+            65,
+            2,
+            12
+          ]
+        ],
+        "makespan": 1158,
+        "mean_latency": 869.46875,
+        "n_jobs": 96,
+        "p95_latency": 1129.0,
+        "policy": "event_loop",
+        "rework_units": 0,
+        "rows": 4,
+        "scenario": "fault",
+        "seed": 5,
+        "throughput": 0.082902,
+        "warp_threads": 8,
+        "work_done": 735,
+        "work_submitted": 735
+      },
+      "policy": "event_loop",
+      "scenario": "fault",
+      "seed": 5
+    }
+  ],
+  "scenarios": [
+    "uniform",
+    "patterned",
+    "mismatched",
+    "bursty",
+    "fault"
+  ],
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "summary": {
+    "bursty": {
+      "event_loop": {
+        "mean": {
+          "completed": 96.0,
+          "defects": 0.0,
+          "delayed_jobs": 0.0,
+          "fault_blast_radius": 0.0,
+          "makespan": 1186.8,
+          "mean_latency": 809.3708334,
+          "n_jobs": 96.0,
+          "p95_latency": 1090.8,
+          "rework_units": 0.0,
+          "rows": 4.0,
+          "seed": 3.0,
+          "throughput": 0.0810782,
+          "warp_threads": 8.0,
+          "work_done": 778.4,
+          "work_submitted": 778.4
+        },
+        "runs": 5
+      },
+      "loom": {
+        "mean": {
+          "completed": 96.0,
+          "defects": 0.0,
+          "delayed_jobs": 0.0,
+          "fault_blast_radius": 0.0,
+          "makespan": 209.4,
+          "mean_latency": 26.679166600000002,
+          "n_jobs": 96.0,
+          "p95_latency": 83.0,
+          "rework_units": 0.0,
+          "rows": 4.0,
+          "seed": 3.0,
+          "throughput": 0.4602596,
+          "warp_threads": 8.0,
+          "work_done": 778.4,
+          "work_submitted": 778.4
+        },
+        "runs": 5
+      },
+      "thread_pool": {
+        "mean": {
+          "completed": 96.0,
+          "defects": 0.0,
+          "delayed_jobs": 0.0,
+          "fault_blast_radius": 0.0,
+          "makespan": 164.0,
+          "mean_latency": 14.920833400000001,
+          "n_jobs": 96.0,
+          "p95_latency": 25.8,
+          "rework_units": 0.0,
+          "rows": 4.0,
+          "seed": 3.0,
+          "throughput": 0.5855665999999999,
+          "warp_threads": 8.0,
+          "work_done": 778.4,
+          "work_submitted": 778.4
+        },
+        "runs": 5
+      }
+    },
+    "fault": {
+      "event_loop": {
+        "mean": {
+          "completed": 96.0,
+          "defects": 0.0,
+          "delayed_jobs": 96.0,
+          "fault_blast_radius": 1.0,
+          "makespan": 1221.8,
+          "mean_latency": 927.4708334,
+          "n_jobs": 96.0,
+          "p95_latency": 1193.0,
+          "rework_units": 0.0,
+          "rows": 4.0,
+          "seed": 3.0,
+          "throughput": 0.0787456,
+          "warp_threads": 8.0,
+          "work_done": 778.4,
+          "work_submitted": 778.4
+        },
+        "runs": 5
+      },
+      "loom": {
+        "mean": {
+          "completed": 96.0,
+          "defects": 80.0,
+          "delayed_jobs": 78.0,
+          "fault_blast_radius": 0.8124998,
+          "makespan": 234.4,
+          "mean_latency": 79.8208332,
+          "n_jobs": 96.0,
+          "p95_latency": 201.8,
+          "rework_units": 80.0,
+          "rows": 4.0,
+          "seed": 3.0,
+          "throughput": 0.41075619999999996,
+          "warp_threads": 8.0,
+          "work_done": 858.4,
+          "work_submitted": 778.4
+        },
+        "runs": 5
+      },
+      "thread_pool": {
+        "mean": {
+          "completed": 96.0,
+          "defects": 81.8,
+          "delayed_jobs": 75.8,
+          "fault_blast_radius": 0.7895833999999999,
+          "makespan": 122.6,
+          "mean_latency": 48.4604168,
+          "n_jobs": 96.0,
+          "p95_latency": 88.4,
+          "rework_units": 81.8,
+          "rows": 4.0,
+          "seed": 3.0,
+          "throughput": 0.7848732,
+          "warp_threads": 8.0,
+          "work_done": 860.2,
+          "work_submitted": 778.4
+        },
+        "runs": 5
+      }
+    },
+    "mismatched": {
+      "event_loop": {
+        "mean": {
+          "completed": 96.0,
+          "defects": 0.0,
+          "delayed_jobs": 0.0,
+          "fault_blast_radius": 0.0,
+          "makespan": 1186.8,
+          "mean_latency": 892.2083333999999,
+          "n_jobs": 96.0,
+          "p95_latency": 1158.0,
+          "rework_units": 0.0,
+          "rows": 4.0,
+          "seed": 3.0,
+          "throughput": 0.0810782,
+          "warp_threads": 8.0,
+          "work_done": 778.4,
+          "work_submitted": 778.4
+        },
+        "runs": 5
+      },
+      "loom": {
+        "mean": {
+          "completed": 96.0,
+          "defects": 0.0,
+          "delayed_jobs": 0.0,
+          "fault_blast_radius": 0.0,
+          "makespan": 330.4,
+          "mean_latency": 134.6604168,
+          "n_jobs": 96.0,
+          "p95_latency": 292.2,
+          "rework_units": 0.0,
+          "rows": 4.0,
+          "seed": 3.0,
+          "throughput": 0.29219,
+          "warp_threads": 8.0,
+          "work_done": 778.4,
+          "work_submitted": 778.4
+        },
+        "runs": 5
+      },
+      "thread_pool": {
+        "mean": {
+          "completed": 96.0,
+          "defects": 0.0,
+          "delayed_jobs": 0.0,
+          "fault_blast_radius": 0.0,
+          "makespan": 104.2,
+          "mean_latency": 41.214583399999995,
+          "n_jobs": 96.0,
+          "p95_latency": 75.0,
+          "rework_units": 0.0,
+          "rows": 4.0,
+          "seed": 3.0,
+          "throughput": 0.9242804,
+          "warp_threads": 8.0,
+          "work_done": 778.4,
+          "work_submitted": 778.4
+        },
+        "runs": 5
+      }
+    },
+    "patterned": {
+      "event_loop": {
+        "mean": {
+          "completed": 96.0,
+          "defects": 0.0,
+          "delayed_jobs": 0.0,
+          "fault_blast_radius": 0.0,
+          "makespan": 1186.8,
+          "mean_latency": 892.2083333999999,
+          "n_jobs": 96.0,
+          "p95_latency": 1158.0,
+          "rework_units": 0.0,
+          "rows": 4.0,
+          "seed": 3.0,
+          "throughput": 0.0810782,
+          "warp_threads": 8.0,
+          "work_done": 778.4,
+          "work_submitted": 778.4
+        },
+        "runs": 5
+      },
+      "loom": {
+        "mean": {
+          "completed": 96.0,
+          "defects": 0.0,
+          "delayed_jobs": 0.0,
+          "fault_blast_radius": 0.0,
+          "makespan": 129.4,
+          "mean_latency": 53.98541659999999,
+          "n_jobs": 96.0,
+          "p95_latency": 101.4,
+          "rework_units": 0.0,
+          "rows": 4.0,
+          "seed": 3.0,
+          "throughput": 0.7435769999999999,
+          "warp_threads": 8.0,
+          "work_done": 778.4,
+          "work_submitted": 778.4
+        },
+        "runs": 5
+      },
+      "thread_pool": {
+        "mean": {
+          "completed": 96.0,
+          "defects": 0.0,
+          "delayed_jobs": 0.0,
+          "fault_blast_radius": 0.0,
+          "makespan": 104.2,
+          "mean_latency": 41.214583399999995,
+          "n_jobs": 96.0,
+          "p95_latency": 75.0,
+          "rework_units": 0.0,
+          "rows": 4.0,
+          "seed": 3.0,
+          "throughput": 0.9242804,
+          "warp_threads": 8.0,
+          "work_done": 778.4,
+          "work_submitted": 778.4
+        },
+        "runs": 5
+      }
+    },
+    "uniform": {
+      "event_loop": {
+        "mean": {
+          "completed": 96.0,
+          "defects": 0.0,
+          "delayed_jobs": 0.0,
+          "fault_blast_radius": 0.0,
+          "makespan": 1186.8,
+          "mean_latency": 892.2083333999999,
+          "n_jobs": 96.0,
+          "p95_latency": 1158.0,
+          "rework_units": 0.0,
+          "rows": 4.0,
+          "seed": 3.0,
+          "throughput": 0.0810782,
+          "warp_threads": 8.0,
+          "work_done": 778.4,
+          "work_submitted": 778.4
+        },
+        "runs": 5
+      },
+      "loom": {
+        "mean": {
+          "completed": 96.0,
+          "defects": 0.0,
+          "delayed_jobs": 0.0,
+          "fault_blast_radius": 0.0,
+          "makespan": 210.0,
+          "mean_latency": 68.0333334,
+          "n_jobs": 96.0,
+          "p95_latency": 175.6,
+          "rework_units": 0.0,
+          "rows": 4.0,
+          "seed": 3.0,
+          "throughput": 0.45949739999999994,
+          "warp_threads": 8.0,
+          "work_done": 778.4,
+          "work_submitted": 778.4
+        },
+        "runs": 5
+      },
+      "thread_pool": {
+        "mean": {
+          "completed": 96.0,
+          "defects": 0.0,
+          "delayed_jobs": 0.0,
+          "fault_blast_radius": 0.0,
+          "makespan": 104.2,
+          "mean_latency": 41.214583399999995,
+          "n_jobs": 96.0,
+          "p95_latency": 75.0,
+          "rework_units": 0.0,
+          "rows": 4.0,
+          "seed": 3.0,
+          "throughput": 0.9242804,
+          "warp_threads": 8.0,
+          "work_done": 778.4,
+          "work_submitted": 778.4
+        },
+        "runs": 5
+      }
+    }
+  }
+}
