@@ -1,0 +1,187 @@
+#!/usr/bin/env python3
+"""Loom Protocol command-line interface.
+
+Subcommands:
+  demo   Run one small simulation and print a human-readable summary.
+  sim    Run one simulation and print its metrics as JSON.
+  bench  Run the full benchmark (bench/bench.py) and write results.
+
+Exit codes: 0 success, 2 core absent (refused cleanly -- numbers are
+never fabricated), 1 usage or other error.
+Python 3 standard library only.
+"""
+
+import argparse
+import importlib.util
+import json
+import os
+import sys
+
+REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+SCENARIOS = ["uniform", "patterned", "mismatched", "bursty", "fault"]
+POLICIES = ["loom", "thread_pool", "event_loop"]
+
+USAGE = """usage: loom <demo|bench|sim> [options]
+
+Loom Protocol CLI (simulation only; see SPEC.md).
+
+  demo    one small run, human-readable summary
+  sim     one run, metrics as JSON
+  bench   scenarios x policies x >=5 seeds -> bench/results.json
+
+Options for demo/sim:
+  --policy POLICY      loom | thread_pool | event_loop (default: loom)
+  --scenario SCENARIO  uniform | patterned | mismatched | bursty | fault
+                       (default: patterned for demo, uniform for sim)
+  --seed SEED          integer seed (default: 1)
+
+Options for bench: --seeds, --scenarios, --policies, --output
+(see `loom bench --help`).
+
+Exit codes: 0 success, 2 core absent (refused, nothing fabricated),
+1 usage or other error.
+"""
+
+
+class CoreAbsent(Exception):
+    """Raised when loom.core.simulate is not available."""
+
+
+def load_simulate():
+    """Return loom.core.simulate, or raise CoreAbsent."""
+    if REPO_ROOT not in sys.path:
+        sys.path.insert(0, REPO_ROOT)
+    try:
+        from loom.core import simulate
+    except Exception as exc:
+        raise CoreAbsent(
+            "loom.core is not available (%s: %s). Refusing to run: "
+            "results are only produced by the real core, never "
+            "fabricated." % (type(exc).__name__, exc)
+        ) from exc
+    if not callable(simulate):
+        raise CoreAbsent(
+            "loom.core.simulate is not callable. Refusing to run: "
+            "results are only produced by the real core, never "
+            "fabricated."
+        )
+    return simulate
+
+
+class _Parser(argparse.ArgumentParser):
+    # Exit code 2 is reserved for "core absent"; usage errors are 1.
+    def error(self, message):
+        self.print_usage(sys.stderr)
+        self.exit(1, "%s: error: %s\n" % (self.prog, message))
+
+
+def _run_one(policy, scenario, seed):
+    """Run a single simulation; return metrics dict or raise."""
+    simulate = load_simulate()
+    metrics = simulate(policy, scenario, seed)
+    if not isinstance(metrics, dict):
+        raise ValueError(
+            "simulate returned %s, expected a dict of metrics"
+            % type(metrics).__name__
+        )
+    return metrics
+
+
+def cmd_demo(argv):
+    parser = _Parser(prog="loom demo", description="One small loom run.")
+    parser.add_argument("--policy", choices=POLICIES, default="loom")
+    parser.add_argument("--scenario", choices=SCENARIOS, default="patterned")
+    parser.add_argument("--seed", type=int, default=1)
+    args = parser.parse_args(argv)
+    try:
+        metrics = _run_one(args.policy, args.scenario, args.seed)
+    except CoreAbsent as exc:
+        print("loom demo: %s" % exc, file=sys.stderr)
+        return 2
+    except Exception as exc:
+        print("loom demo: error: %s: %s" % (type(exc).__name__, exc),
+              file=sys.stderr)
+        return 1
+    print(
+        "Loom demo: policy=%s scenario=%s seed=%d"
+        % (args.policy, args.scenario, args.seed)
+    )
+    for key in sorted(metrics):
+        print("  %s: %s" % (key, metrics[key]))
+    print("Simulation only -- see SPEC.md for what this does not claim.")
+    return 0
+
+
+def cmd_sim(argv):
+    parser = _Parser(
+        prog="loom sim", description="One run, metrics as JSON."
+    )
+    parser.add_argument("--policy", choices=POLICIES, default="loom")
+    parser.add_argument("--scenario", choices=SCENARIOS, default="uniform")
+    parser.add_argument("--seed", type=int, default=1)
+    args = parser.parse_args(argv)
+    try:
+        metrics = _run_one(args.policy, args.scenario, args.seed)
+        payload = {
+            "policy": args.policy,
+            "scenario": args.scenario,
+            "seed": args.seed,
+            "metrics": metrics,
+        }
+        text = json.dumps(payload, indent=2, sort_keys=True)
+    except CoreAbsent as exc:
+        print("loom sim: %s" % exc, file=sys.stderr)
+        return 2
+    except Exception as exc:
+        print("loom sim: error: %s: %s" % (type(exc).__name__, exc),
+              file=sys.stderr)
+        return 1
+    print(text)
+    return 0
+
+
+def cmd_bench(argv):
+    """Delegate to bench/bench.py so there is one benchmark code path."""
+    bench_path = os.path.join(REPO_ROOT, "bench", "bench.py")
+    if not os.path.isfile(bench_path):
+        print("loom bench: error: %s not found" % bench_path, file=sys.stderr)
+        return 1
+    spec = importlib.util.spec_from_file_location("loom_bench", bench_path)
+    module = importlib.util.module_from_spec(spec)
+    try:
+        spec.loader.exec_module(module)
+    except Exception as exc:
+        print(
+            "loom bench: error: cannot load bench/bench.py: %s: %s"
+            % (type(exc).__name__, exc),
+            file=sys.stderr,
+        )
+        return 1
+    # bench.main already implements exit codes 0/2/1, including the
+    # refuse-without-core rule and writing no results file then.
+    return module.main(argv)
+
+
+def main(argv=None):
+    argv = list(sys.argv[1:] if argv is None else argv)
+    if not argv:
+        print(USAGE, file=sys.stderr)
+        return 1
+    command, rest = argv[0], argv[1:]
+    if command in ("-h", "--help", "help"):
+        print(USAGE)
+        return 0
+    if command == "demo":
+        return cmd_demo(rest)
+    if command == "sim":
+        return cmd_sim(rest)
+    if command == "bench":
+        return cmd_bench(rest)
+    print("loom: error: unknown command %r\n" % command, file=sys.stderr)
+    print(USAGE, file=sys.stderr)
+    return 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())
